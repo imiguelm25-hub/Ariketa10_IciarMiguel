@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">Ariketa10_IciarMiguel</string>
+    <string name="app_name">Bidai Agentzia</string>
+    <string name="hasiera_izenburua">Ongi etorri Bidaia Agentziara</string>
+    <string name="btn_gehitu_bidaia">Gehitu Bidaia</string>
+    <string name="btn_ezabatu_bidaia">Ezabatu Bidaia</string>
+    <string name="btn_ikusi_bidaiak">Ikusi Bidaiak</string>
 </resources>
